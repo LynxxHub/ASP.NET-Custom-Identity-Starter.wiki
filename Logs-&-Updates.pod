@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Update Logs</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        .commit {
+            background-color: #ffffff;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+
+        .date {
+            font-weight: bold;
+            border-bottom: 2px solid #e0e0e0;
+            margin-bottom: 10px;
+            padding-bottom: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="commit">
+        <div class="date">30th of October</div>
+        <h3>🚀 Extended User Identity 🧬</h3>
+        <ul>
+            <li>✨ Introduced ApplicationUser for enriched user profiles.</li>
+            <li>📂 Profile attributes: information, contact, preferences & toggles.</li>
+            <li>🔄 Standard account operations: login, logout, lock, and update.</li>
+            <li>🗄️ Data integration with EFCore. Successful migrations.</li>
+            <li>🎨 Revamped registration UI to collect extensive user info.</li>
+            <li>🔜 Upcoming: Advanced roles & a refined Admin panel.</li>
+        </ul>
+        
+        <h3>🚀 Enhancing ApplicationUser with Profile Picture 📸</h3>
+        <ul>
+            <li>📌 Incorporated `ProfilePictureURL` property in `ApplicationUser`.</li>
+            <li>🌐 Avatar editing integrated within `Profile` navigation.</li>
+            <li>📂 Default avatar directory: `wwwroot/img/avatars`. Configurable for external storages like Azure Blob.</li>
+            <li>🎨 Dynamic avatar previews with JS effects.</li>
+        </ul>
+    </div>
+
+    <div class="commit">
+        <div class="date">31st of October</div>
+        <h3>🔧 Profile Index UI Refactoring & Role Enhancements 🌐</h3>
+        <ul>
+            <li>✨ User attribute fields, including first name, last name, and address, are now editable.</li>
+            <li>🚀 Custom role class has new properties for an improved experience.</li>
+        </ul>
+        
+        <h3>🚀 ASP.NET_Custom_Identity_Starter.Models Enhancements 🛠️</h3>
+        <ul>
+            <li>✨ Further customized `ApplicationRole` beyond the standard IdentityRole.</li>
+            <li>📝 Roles now have descriptions.</li>
+            <li>📅 Tracking for role creation and modifications.</li>
+            <li>✅ Introduced an `IsActive` toggle for role status.</li>
+            <li>🔧 Methods for activating/deactivating roles on-demand. Seamless migrations and data management.</li>
+        </ul>
+    </div>
+
+    <div class="commit">
+        <div class="date">1st of November</div>
+        <h3>🚀 Admin Panel & User Management Enhancements 🎚️</h3>
+        <ul>
+            <li>📋 New Admin Panel for robust user management.</li>
+            <li>📜 Display features for `Username`, `Email`, and `Last Login Date`.</li>
+            <li>🔧 Action options for user details: `View`, `Edit`, and `Delete`.</li>
+            <li>🔐 Emphasized security using ASP.NET Custom Identity.</li>
+        </ul>
+
+        <h3>🖥️ Middleware & Sign-in Manager Refinements 🛠️</h3>
+        <ul>
+            <li>🔄 `CustomSignInManager` methods overridden for enhanced functionality.</li>
+            <li>🍪 `LastLoginMiddleware` developed to manage login data for cookie-based sessions.</li>
+        </ul>
+    </div>
+
+</body>
+</html>
