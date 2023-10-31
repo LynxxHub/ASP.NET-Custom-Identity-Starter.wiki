@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentation Wiki</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            height: 100vh;
+        }
+
+        nav {
+            width: 250px;
+            background-color: #333;
+            overflow: auto;
+            color: white;
+            padding: 20px 0;
+            position: fixed;
+            height: 100%;
+            top: 0;
+            left: 0;
+        }
+
+        nav a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            margin: 5px 0;
+            transition: background-color 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #555;
+        }
+
+        main {
+            flex: 1;
+            padding: 20px;
+            margin-left: 250px;
+        }
+
+        h2, h3 {
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 10px;
+            margin-top: 20px;
+        }
+
+        .emoji {
+            margin-right: 10px;
+        }
+
+        pre {
+            background-color: #f4f4f4;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>📚 Documentation Wiki</h2>
+        <a href="#ApplicationUser">🧩 ApplicationUser</a>
+    </nav>
+
+    <main>
+        <section id="ApplicationUser">
+            <h2>🧩 ApplicationUser Class</h2>
+            <p>The <code>ApplicationUser</code> class extends the base <code>IdentityUser</code> class. It provides additional profile, contact, preference, and account metadata fields for a user in the ASP.NET custom identity system.</p>
+
+            <h3>Properties</h3>
+            <ul>
+                <li><span class="emoji">📛</span> <strong>FirstName</strong>: Represents the user's first name.</li>
+                <li><span class="emoji">📛</span> <strong>LastName</strong>: Represents the user's last name.</li>
+                <li><span class="emoji">📅</span> <strong>DateOfBirth</strong>: Represents the user's date of birth.</li>
+                <li><span class="emoji">🖼</span> <strong>ProfilePictureUrl</strong>: URL to the user's profile picture.</li>
+                <li><span class="emoji">👤</span> <strong>Gender</strong>: Represents the user's gender.</li>
+                <!-- Add the rest of the properties here -->
+            </ul>
+
+            <h3>Methods</h3>
+            <ul>
+                <li>
+                    <span class="emoji">🔄</span> <strong>UpdateProfile</strong>:
+                    <pre><code>
+var user = new ApplicationUser();
+user.UpdateProfile(
+  firstName: "John",
+  lastName: "Doe",
+  dateOfBirth: new DateTime(1990, 1, 1),
+  profilePictureUrl: "http://example.com/profile-pic.jpg",
+  gender: "Male"
+);
+                    </code></pre>
+                </li>
+                <li>
+                    <span class="emoji">📞</span> <strong>UpdateContactInfo</strong>:
+                    <pre><code>
+user.UpdateContactInfo(
+  address: "123 Elm Street",
+  city: "Springfield",
+  state: "IL",
+  country: "USA",
+  postalCode: "12345"
+);
+                    </code></pre>
+                </li>
+                <!-- Add the rest of the methods here -->
+            </ul>
+        </section>
+    </main>
+
+</body>
+
+</html>
