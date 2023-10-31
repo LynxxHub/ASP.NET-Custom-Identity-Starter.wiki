@@ -14,7 +14,7 @@
     
     <nav>
         <ul>
-            <li><a href="#ApplicationUser">ApplicationUser Class</a></li>
+            <li><a href="https://github.com/LynxxHub/ASP.NET-Custom-Identity-Starter/wiki/ApplicationUser-Class">ApplicationUser Class</a></li>
             <!-- Add other classes or sections as links here -->
         </ul>
     </nav>
